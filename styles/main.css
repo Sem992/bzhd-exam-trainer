@@ -1,0 +1,27 @@
+.block-container{max-width:920px;padding-top:2.5rem;padding-bottom:3rem}
+h1,h2,h3{letter-spacing:-.01em;color:#1F2933}
+.brand{font-size:1.35rem;font-weight:700;color:#1F2933;margin:0}
+.brand-sub{color:#6B7785;font-size:.9rem;margin:0}
+.pill{display:inline-block;padding:.18rem .7rem;border-radius:999px;font-size:.82rem;font-weight:600}
+.pill-main{background:#E3EFE8;color:#25623F}
+.pill-test{background:#FBEFD5;color:#8A5A00}
+.banner-test{background:#FBF3DF;border:1px solid #F0DDB0;color:#6D4B00;border-radius:10px;padding:.5rem .9rem;font-size:.9rem;margin-bottom:1rem}
+.card{background:#fff;border:1px solid #E3E7EC;border-radius:14px;padding:1rem 1.3rem;margin-bottom:.8rem}
+.card-q{font-size:1.25rem;font-weight:650;line-height:1.4;color:#1F2933}
+.muted{color:#6B7785;font-size:.9rem}
+.tile{background:#fff;border:1px solid #E3E7EC;border-radius:14px;padding:.9rem 1.1rem}
+.tile b{display:block;font-size:1.9rem;line-height:1.1;color:#1F2933}
+.tile span{color:#6B7785;font-size:.88rem}
+.chip{display:inline-block;padding:.1rem .6rem;border-radius:8px;font-size:.8rem;font-weight:600;background:#EDF0F3;color:#44505C}
+.chip-know{background:#E3EFE8;color:#25623F}.chip-repeat{background:#FBEFD5;color:#8A5A00}.chip-dont{background:#F8E2E0;color:#9A2B22}
+.tag{background:#E8EFF6;color:#2F6B9A;border-radius:6px;padding:.05rem .5rem;font-size:.78rem;font-weight:600}
+.stButton>button,.stDownloadButton>button{min-height:2.9rem;border-radius:10px;font-weight:600}
+[data-testid="stExpander"]{background:#fff;border-radius:12px}
+@media (max-width:640px){
+ .block-container{padding:2.5rem .8rem 2.5rem}
+ .card{padding:.9rem 1rem}.card-q{font-size:1.1rem}.tile b{font-size:1.5rem}
+}
+.tile{margin-bottom:.5rem}
+@media (max-width:640px){h1{font-size:1.7rem!important;line-height:1.2}}
+[data-testid="stButtonGroup"]>div{flex-wrap:wrap!important;overflow:visible!important}
+[data-testid="stButtonGroup"] button{font-size:.85rem}
